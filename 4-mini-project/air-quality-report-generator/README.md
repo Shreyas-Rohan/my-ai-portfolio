@@ -79,4 +79,7 @@ Push to GitHub → share.streamlit.io → *New app* → `app.py` → **Advanced 
 
 https://github.com/user-attachments/assets/c7c4727f-8a12-407f-bd70-3d3f30c43817
 
+Deployed Url:
+https://my-ai-portfolio-xh7p5w9nsv9v2cqxocxvkc.streamlit.app/
+
 
